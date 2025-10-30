@@ -1,0 +1,17 @@
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\bin\Debug\net8.0-windows\1_async_await.exe
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\bin\Debug\net8.0-windows\1_async_await.deps.json
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\bin\Debug\net8.0-windows\1_async_await.runtimeconfig.json
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\bin\Debug\net8.0-windows\1_async_await.dll
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\bin\Debug\net8.0-windows\1_async_await.pdb
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\_1_async_await.Form1.resources
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.csproj.GenerateResource.cache
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.AssemblyInfoInputs.cache
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.AssemblyInfo.cs
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.csproj.CoreCompileInputs.cache
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.dll
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\refint\1_async_await.dll
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.pdb
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\1_async_await.genruntimeconfig.cache
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\ref\1_async_await.dll
+C:\Users\nikhi\OneDrive\Desktop\Stryker\Day 1\1_async_await\1_async_await\obj\Debug\net8.0-windows\_1_async_await.frm_Sync.resources
