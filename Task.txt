@@ -1,0 +1,45 @@
+
+
+
+
+Async Code and PPT  
+https://github.com/nikhilshah85/advance_net_stryker_oct25.git
+----------------------------------------------------------------------------------------------
+Task Activity 1 : (You can use the same application)
+a. add a new winForm to the app, 
+b. add 3 buttons on the form, PatientA, PatientB,PatientC
+c. create 3 .txt files in ur system(anywhere, c,d drive or desktop or even the same app bin dbug folder)
+	we want to open the files and read total number of characters in the file
+	and update the same on the labels
+d. take a 4th button and execute all the methods on single click
+(for total charaters in the file, you can use the length property of reader)
+----------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
